@@ -4,7 +4,7 @@
 
 | Requirement | Needed for |
 | --- | --- |
-| **PHP 8.0+** | The whole library. |
+| **PHP 8.2+** | The whole library. |
 | **`ext-fileinfo`** | Detecting the real MIME type of a file (used by validation and `File::getRealMimeType()`). Bundled with most PHP builds. |
 | **`ext-ftp`** | Only the [FTP adapter](FTP-Adapter). |
 | **`aws/aws-sdk-php`** | Only the [S3 adapter](S3-Adapter). |
@@ -69,7 +69,7 @@ constraint that allows compatible updates:
 ```json
 {
     "require": {
-        "initphp/upload": "^1.0"
+        "initphp/upload": "^3.0"
     }
 }
 ```

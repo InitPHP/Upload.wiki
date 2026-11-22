@@ -1,7 +1,7 @@
 # InitPHP Upload — Wiki
 
 Welcome to the official documentation for **`initphp/upload`** — a small,
-adapter-based file-upload library for **PHP 8.0+**.
+adapter-based file-upload library for **PHP 8.2+**.
 
 It validates an uploaded (or local) file and stores it on **local disk**, an
 **FTP/FTPS server**, or **Amazon S3** through one consistent API. Swap the
@@ -88,7 +88,7 @@ foreach (File::setPost('photos') as $file) {
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.0
+- **Minimum PHP**: 8.2
 - **Required extensions**: `ext-fileinfo`
 - **Optional**: `ext-ftp` (FTP adapter), `aws/aws-sdk-php` (S3 adapter)
 - **Packagist**: [`initphp/upload`](https://packagist.org/packages/initphp/upload)

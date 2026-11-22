@@ -104,8 +104,9 @@ new S3Adapter([
 ]);
 ```
 
-For S3, you can also rely on the SDK's default credential chain (IAM roles)
-and leave `key`/`secret_key` empty.
+The S3 adapter always passes `key` and `secret_key` to the SDK and does not
+fall back to the SDK's default credential chain. If you rely on IAM roles,
+build the `Aws\S3\S3Client` yourself.
 
 ## 8. Mind object visibility on S3
 

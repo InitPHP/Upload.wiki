@@ -122,8 +122,10 @@ try {
 
 ## Tips
 
-- **Never hard-code AWS keys.** Read them from the environment, or rely on the
-  SDK's default credential chain (IAM roles, `~/.aws/credentials`).
+- **Never hard-code AWS keys.** Read them from the environment. The adapter always
+  passes `key` and `secret_key` to the SDK, so the SDK's default credential
+  chain (IAM roles, `~/.aws/credentials`) is not used; for that, build the
+  `Aws\S3\S3Client` yourself.
 - The package builds the request with `SourceFile`, so the SDK streams the
   file from disk rather than buffering it in memory — fine for large objects.
 - Pair `allowed_extensions` with `allowed_mime_types` so the stored key's

@@ -68,8 +68,9 @@ misconfiguration.
 
 Not an exception — the write itself failed. Common causes:
 
-- **Local:** `dir` is not writable by the PHP process, or could not be created.
-  Check ownership/permissions.
+- **Local:** `dir` is not writable by the PHP process. Check ownership/permissions.
+  (A destination directory that cannot be created throws an `UploadException`
+  instead.)
 - **FTP:** the `ftp_fput` transfer returned false (server rejected the path or
   ran out of space).
 - **S3:** the SDK response carried no `ObjectURL`.
